@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Bilona Ghee Jar</title>
+  <desc id="desc">A glass jar of golden bilona ghee with warm highlights.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1cb"/>
+      <stop offset="1" stop-color="#d99a43"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffefa" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#f3ecdc" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="ghee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd868"/>
+      <stop offset="1" stop-color="#d99a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="392" rx="182" ry="35" fill="#7f4f1f" opacity="0.28"/>
+  <g transform="translate(188 82)">
+    <rect x="54" y="0" width="156" height="44" rx="18" fill="#8d4e1f"/>
+    <rect x="42" y="34" width="180" height="38" rx="19" fill="#a7622a"/>
+    <rect x="0" y="66" width="264" height="288" rx="72" fill="url(#jar)" stroke="#b68745" stroke-width="7"/>
+    <path d="M26 150C58 136 198 136 238 152V312C208 328 72 328 26 312Z" fill="url(#ghee)"/>
+    <path d="M36 154C64 144 188 144 226 156" fill="none" stroke="#ffe8a4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M98 114C114 86 151 86 166 114" fill="none" stroke="#fff6da" stroke-width="8" stroke-linecap="round"/>
+    <rect x="182" y="116" width="32" height="196" rx="14" fill="#fffdf1" opacity="0.46"/>
+  </g>
+  <circle cx="132" cy="116" r="30" fill="#fff3ce" opacity="0.56"/>
+</svg>

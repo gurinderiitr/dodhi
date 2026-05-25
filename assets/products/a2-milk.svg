@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">A2 Buffalo Milk Bottle</title>
+  <desc id="desc">A glass milk bottle and cream swirl on warm neutral background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9efd5"/>
+      <stop offset="1" stop-color="#e4c28e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffef9" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#f1f6ff" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffef4"/>
+      <stop offset="1" stop-color="#fff4d5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="400" rx="180" ry="34" fill="#c39252" opacity="0.35"/>
+  <path d="M60 310C130 260 230 250 320 280C410 310 500 304 580 260V480H60Z" fill="#f6ddad" opacity="0.72"/>
+  <g transform="translate(230 78)">
+    <rect x="58" y="0" width="64" height="60" rx="16" fill="#7c4518"/>
+    <rect x="48" y="44" width="84" height="30" rx="15" fill="#9d5f2a"/>
+    <rect x="30" y="66" width="120" height="280" rx="56" fill="url(#glass)" stroke="#c9a979" stroke-width="6"/>
+    <path d="M46 160C76 146 104 146 134 160V324C104 340 76 340 46 324Z" fill="url(#milk)"/>
+    <path d="M50 166C80 156 101 156 130 166" fill="none" stroke="#f0d29d" stroke-width="8" stroke-linecap="round"/>
+    <rect x="74" y="210" width="36" height="96" rx="14" fill="#fffdf6" opacity="0.5"/>
+  </g>
+  <circle cx="476" cy="128" r="42" fill="#fff7df" opacity="0.68"/>
+  <path d="M454 128C462 109 490 109 498 128C504 142 494 160 476 160C458 160 448 142 454 128Z" fill="#fff3d1"/>
+</svg>

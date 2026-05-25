@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Set Curd Cup</title>
+  <desc id="desc">A traditional curd clay cup with creamy texture and leaves.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8ebd4"/>
+      <stop offset="1" stop-color="#d7b07e"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bf7f43"/>
+      <stop offset="1" stop-color="#8f5528"/>
+    </linearGradient>
+    <radialGradient id="curd" cx="0.45" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#fffef7"/>
+      <stop offset="1" stop-color="#f6e9cc"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="390" rx="190" ry="36" fill="#8e5a2d" opacity="0.3"/>
+  <path d="M120 346H520L476 206H164Z" fill="url(#clay)"/>
+  <ellipse cx="320" cy="206" rx="156" ry="48" fill="#c3874a"/>
+  <ellipse cx="320" cy="204" rx="136" ry="36" fill="url(#curd)"/>
+  <path d="M220 201C248 183 274 217 302 199C330 181 352 224 386 201C408 186 426 192 444 205" fill="none" stroke="#ead6ae" stroke-width="10" stroke-linecap="round"/>
+  <g transform="translate(128 86)">
+    <path d="M0 66C28 0 86 10 104 62C62 72 22 72 0 66Z" fill="#4d6c4f"/>
+    <path d="M12 66C42 22 70 28 86 60" fill="none" stroke="#d7e0be" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(430 90)">
+    <path d="M0 66C28 0 86 10 104 62C62 72 22 72 0 66Z" fill="#4d6c4f"/>
+    <path d="M12 66C42 22 70 28 86 60" fill="none" stroke="#d7e0be" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
